@@ -1,0 +1,32 @@
+# Unity-generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local editor and IDE files
+/.claude/
+/.idea/
+/.vs/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.user
+/*.userprefs
+/*.pidb
+
+# Course working materials
+/Reference Sheet/
+/Screenshots/
+/Videos/
+/UI_Audit_Report.md
+/UI_Fix_Plan_16x9.md
+
+Thumbs.db
+.DS_Store
