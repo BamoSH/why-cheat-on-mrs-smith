@@ -4,6 +4,8 @@
 
 Built in Unity for an **Adaptive Controller**. The assigned prompt was **“Procter an exam”**.
 
+**[Download the Windows build](../../releases/latest)**
+
 ![The main menu shows Mrs Smith and her students in front of a chalkboard.](docs/images/menu.png)
 
 ## Gameplay
